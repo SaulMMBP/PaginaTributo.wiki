@@ -43,3 +43,5 @@ Página completa
 
 Todos los prototipos fueron realizados en figma.
 
+## Referencia
+Buckethead. (2021, 11 de noviembre). Wikipedia, La enciclopedia libre. Fecha de consulta: 19:45, mayo 4, 2022 desde https://es.wikipedia.org/w/index.php?title=Buckethead&oldid=139655253.
